@@ -6,7 +6,7 @@ btn.addEventListener("click", control);
 
 
 function control (e){
-	// console.dir(video);
+	// Функція контролю відео
 
 	if (video.paused) {
 		video.play()
