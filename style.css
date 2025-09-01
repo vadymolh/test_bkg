@@ -13,3 +13,35 @@ body {
 	/* min-width: 100%; */
 	min-height: 100%;
 }
+
+
+.content {
+	position: fixed;
+	bottom:0;
+	background-color: rgba(0,0,0, .5);
+	color: #f2f2f2;
+	padding: 30px;
+}
+
+
+.content h2, .content p {
+	margin: 20px 0;
+}
+
+#pause-btn {
+	padding: 20px;
+	font-size: 20px;
+	border-radius: 20px;
+	border-style: none;
+  cursor: pointer;
+	min-width: 150px;
+	transition: transform .3s;
+	background-color:  rgba(0,0,0, .5);
+	color: #f2f2f2;
+}
+
+
+#pause-btn:hover {
+	background-color:  rgba(25,25,25, .9);
+	transform: scale(1.05);
+}
